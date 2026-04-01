@@ -1,0 +1,2 @@
+# blyadina
+uchilka shlupka
